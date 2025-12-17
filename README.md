@@ -57,7 +57,7 @@ string_calculator/
 
 ```bash
 git clone https://github.com/bhaveshshiyani/String-calculator-TTD.git
-cd string_calculator
+cd String-calculator-TTD
 ```
 2. **Install dependencies**:
 ```bash
